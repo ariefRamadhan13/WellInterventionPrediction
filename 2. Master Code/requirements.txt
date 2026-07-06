@@ -1,0 +1,8 @@
+PyQt6
+pandas
+numpy
+scikit-learn
+xgboost
+joblib
+openpyxl
+qt-material
